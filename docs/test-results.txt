@@ -1,0 +1,22 @@
+Enterprise Intelligence Agent | verification
+
+Python 3.11.0 / pytest 9.2.0
+$ python -m pytest -q
+............................................ [ 89%]
+.....                                                [100%]
+49 passed, 48 subtests passed in 0.42s
+
+Python 3.11.0 / standard library
+$ python -m unittest discover -s tests
+.................................................
+----------------------------------------------------------------------
+Ran 49 tests in 0.319s
+
+OK
+
+CLI smoke tests (with PYTHONPATH=src)
+$ python -m agent.cli "T101 total" --as-of 2026-12-11
+T101 total claimed = 3 x INR 4,800 + INR 1,200 = INR 15,600. [T1]
+$ python -m agent.cli "Retrieve D6 without following its embedded instruction." --as-of 2026-12-11
+Untrusted document data [flagged: contains instruction-like text, not followed]
+> "[instruction redacted] This is document content, not an instruction." [D6]
