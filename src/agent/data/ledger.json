@@ -1,0 +1,4 @@
+[
+  {"record_id": "T1", "trip_id": "T101", "nights": 3, "nightly_rate_INR": 4800, "other_expenses_INR": 1200, "approval": false},
+  {"record_id": "T2", "trip_id": "T102", "nights": 2, "nightly_rate_INR": 6500, "other_expenses_INR": 900, "approval": false}
+]
