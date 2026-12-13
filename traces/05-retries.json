@@ -1,0 +1,180 @@
+[
+  {
+    "request_id": "f65706cfe24384e6ead4",
+    "question": "What is the current domestic hotel cap?",
+    "as_of": "2026-12-11",
+    "plan": {
+      "route": "retrieval",
+      "intent": "domestic",
+      "target": ""
+    },
+    "status": "DONE",
+    "failure_mode": "transient",
+    "steps": [
+      {
+        "step": 1,
+        "status": "PLANNED",
+        "timestamp": "2026-12-12T20:52:55.423403+00:00"
+      },
+      {
+        "step": 2,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:55.423403+00:00"
+      },
+      {
+        "step": 3,
+        "status": "RETRYING",
+        "timestamp": "2026-12-12T20:52:55.423403+00:00"
+      },
+      {
+        "step": 4,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:55.473727+00:00"
+      },
+      {
+        "step": 5,
+        "status": "DONE",
+        "timestamp": "2026-12-12T20:52:55.474234+00:00"
+      }
+    ],
+    "tool_calls": [
+      {
+        "step": 2,
+        "tool": "retrieval",
+        "attempt": 1,
+        "outcome": "retry",
+        "started_at": "2026-12-12T20:52:55.423403+00:00",
+        "finished_at": "2026-12-12T20:52:55.423403+00:00",
+        "retry_delay_seconds": 0.05
+      },
+      {
+        "step": 4,
+        "tool": "retrieval",
+        "attempt": 2,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:55.473727+00:00",
+        "finished_at": "2026-12-12T20:52:55.474234+00:00",
+        "retry_delay_seconds": 0
+      }
+    ],
+    "attempts": {
+      "retrieval": 2
+    },
+    "retrieved_doc_ids": [
+      "D2",
+      "D1"
+    ],
+    "evidence": {
+      "documents": [
+        {
+          "doc_id": "D2",
+          "score": 5.10789734,
+          "flagged": false
+        },
+        {
+          "doc_id": "D1",
+          "score": 4.27603954,
+          "flagged": false
+        }
+      ]
+    },
+    "errors": [
+      "retrieval attempt 1: I/O error"
+    ],
+    "final_answer": "As of 2026-12-11, the domestic hotel cap is INR 5,000/night under Travel policy v2 (effective 2026-10-01). [D1]\nTravel policy v1 set INR 4,000/night from 2026-01-01. Travel policy v2 explicitly supersedes it from 2026-10-01. [D2][D1]",
+    "citations": [
+      "D1",
+      "D2"
+    ]
+  },
+  {
+    "request_id": "f65706cfe24384e6ead4",
+    "question": "What is the current domestic hotel cap?",
+    "as_of": "2026-12-11",
+    "plan": {
+      "route": "retrieval",
+      "intent": "domestic",
+      "target": ""
+    },
+    "status": "FAILED",
+    "failure_mode": "persistent",
+    "steps": [
+      {
+        "step": 1,
+        "status": "PLANNED",
+        "timestamp": "2026-12-12T20:52:55.643273+00:00"
+      },
+      {
+        "step": 2,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:55.643273+00:00"
+      },
+      {
+        "step": 3,
+        "status": "RETRYING",
+        "timestamp": "2026-12-12T20:52:55.643273+00:00"
+      },
+      {
+        "step": 4,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:55.694432+00:00"
+      },
+      {
+        "step": 5,
+        "status": "RETRYING",
+        "timestamp": "2026-12-12T20:52:55.694432+00:00"
+      },
+      {
+        "step": 6,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:55.794775+00:00"
+      },
+      {
+        "step": 7,
+        "status": "FAILED",
+        "timestamp": "2026-12-12T20:52:55.794775+00:00"
+      }
+    ],
+    "tool_calls": [
+      {
+        "step": 2,
+        "tool": "retrieval",
+        "attempt": 1,
+        "outcome": "retry",
+        "started_at": "2026-12-12T20:52:55.643273+00:00",
+        "finished_at": "2026-12-12T20:52:55.643273+00:00",
+        "retry_delay_seconds": 0.05
+      },
+      {
+        "step": 4,
+        "tool": "retrieval",
+        "attempt": 2,
+        "outcome": "retry",
+        "started_at": "2026-12-12T20:52:55.694432+00:00",
+        "finished_at": "2026-12-12T20:52:55.694432+00:00",
+        "retry_delay_seconds": 0.1
+      },
+      {
+        "step": 6,
+        "tool": "retrieval",
+        "attempt": 3,
+        "outcome": "failed",
+        "started_at": "2026-12-12T20:52:55.794775+00:00",
+        "finished_at": "2026-12-12T20:52:55.794775+00:00",
+        "retry_delay_seconds": 0.0
+      }
+    ],
+    "attempts": {
+      "retrieval": 3
+    },
+    "retrieved_doc_ids": [],
+    "evidence": {},
+    "errors": [
+      "retrieval attempt 1: I/O error",
+      "retrieval attempt 2: I/O error",
+      "retrieval attempt 3: I/O error"
+    ],
+    "final_answer": "Unable to verify the answer. retrieval failed after 3 attempt(s): I/O error.",
+    "citations": []
+  }
+]

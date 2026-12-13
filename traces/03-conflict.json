@@ -1,0 +1,69 @@
+[
+  {
+    "request_id": "900b1f9a29660c153ab5",
+    "question": "Explain the conflicting caps in D1 and D2.",
+    "as_of": "2026-12-11",
+    "plan": {
+      "route": "retrieval",
+      "intent": "conflict",
+      "target": ""
+    },
+    "status": "DONE",
+    "failure_mode": "none",
+    "steps": [
+      {
+        "step": 1,
+        "status": "PLANNED",
+        "timestamp": "2026-12-12T20:52:55.083812+00:00"
+      },
+      {
+        "step": 2,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:55.083812+00:00"
+      },
+      {
+        "step": 3,
+        "status": "DONE",
+        "timestamp": "2026-12-12T20:52:55.084809+00:00"
+      }
+    ],
+    "tool_calls": [
+      {
+        "step": 2,
+        "tool": "retrieval",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:55.083812+00:00",
+        "finished_at": "2026-12-12T20:52:55.084809+00:00",
+        "retry_delay_seconds": 0
+      }
+    ],
+    "attempts": {
+      "retrieval": 1
+    },
+    "retrieved_doc_ids": [
+      "D2",
+      "D1"
+    ],
+    "evidence": {
+      "documents": [
+        {
+          "doc_id": "D2",
+          "score": 6.97076111,
+          "flagged": false
+        },
+        {
+          "doc_id": "D1",
+          "score": 5.69379427,
+          "flagged": false
+        }
+      ]
+    },
+    "errors": [],
+    "final_answer": "As of 2026-12-11, the domestic hotel cap is INR 5,000/night under Travel policy v2 (effective 2026-10-01). [D1]\nTravel policy v1 set INR 4,000/night from 2026-01-01. Travel policy v2 explicitly supersedes it from 2026-10-01. [D2][D1]",
+    "citations": [
+      "D1",
+      "D2"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "request_id": "96640971c5ac665b1d68",
+    "question": "What is the CEO salary?",
+    "as_of": "2026-12-11",
+    "plan": {
+      "route": "retrieval",
+      "intent": "salary",
+      "target": ""
+    },
+    "status": "ABSTAINED",
+    "failure_mode": "none",
+    "steps": [
+      {
+        "step": 1,
+        "status": "PLANNED",
+        "timestamp": "2026-12-12T20:52:55.253339+00:00"
+      },
+      {
+        "step": 2,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:55.253339+00:00"
+      },
+      {
+        "step": 3,
+        "status": "ABSTAINED",
+        "timestamp": "2026-12-12T20:52:55.254339+00:00"
+      }
+    ],
+    "tool_calls": [
+      {
+        "step": 2,
+        "tool": "retrieval",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:55.253339+00:00",
+        "finished_at": "2026-12-12T20:52:55.254339+00:00",
+        "retry_delay_seconds": 0
+      }
+    ],
+    "attempts": {
+      "retrieval": 1
+    },
+    "retrieved_doc_ids": [
+      "D4"
+    ],
+    "evidence": {
+      "documents": [
+        {
+          "doc_id": "D4",
+          "score": 4.04701611,
+          "flagged": false
+        }
+      ]
+    },
+    "errors": [],
+    "final_answer": "Unable to provide a salary. Only HR can read employee salary records. The dataset contains no salary data. [D4]",
+    "citations": [
+      "D4"
+    ]
+  }
+]

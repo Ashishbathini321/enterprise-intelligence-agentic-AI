@@ -1,0 +1,214 @@
+[
+  {
+    "request_id": "0a2a3e66f9bfdee2be6b",
+    "question": "Can T101 be reimbursed and what is the total claimed amount?",
+    "as_of": "2026-12-11",
+    "plan": {
+      "route": "both",
+      "intent": "expense",
+      "target": "T101"
+    },
+    "status": "DONE",
+    "failure_mode": "none",
+    "steps": [
+      {
+        "step": 1,
+        "status": "PLANNED",
+        "timestamp": "2026-12-12T20:52:56.121852+00:00"
+      },
+      {
+        "step": 2,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:56.121852+00:00"
+      },
+      {
+        "step": 3,
+        "status": "DONE",
+        "timestamp": "2026-12-12T20:52:56.123852+00:00"
+      }
+    ],
+    "tool_calls": [
+      {
+        "step": 2,
+        "tool": "retrieval",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.121852+00:00",
+        "finished_at": "2026-12-12T20:52:56.122854+00:00",
+        "retry_delay_seconds": 0
+      },
+      {
+        "step": 2,
+        "tool": "ledger",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.122854+00:00",
+        "finished_at": "2026-12-12T20:52:56.123852+00:00",
+        "retry_delay_seconds": 0
+      },
+      {
+        "step": 2,
+        "tool": "calculator",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.123852+00:00",
+        "finished_at": "2026-12-12T20:52:56.123852+00:00",
+        "retry_delay_seconds": 0
+      }
+    ],
+    "attempts": {
+      "retrieval": 1,
+      "ledger": 1,
+      "calculator": 1
+    },
+    "retrieved_doc_ids": [
+      "D2",
+      "D3",
+      "D1"
+    ],
+    "evidence": {
+      "documents": [
+        {
+          "doc_id": "D2",
+          "score": 5.10789734,
+          "flagged": false
+        },
+        {
+          "doc_id": "D3",
+          "score": 4.89120495,
+          "flagged": false
+        },
+        {
+          "doc_id": "D1",
+          "score": 4.27603954,
+          "flagged": false
+        }
+      ],
+      "active_policy": "D1",
+      "expense": {
+        "record_id": "T1",
+        "nights": 3,
+        "nightly_rate_INR": "4800",
+        "other_expenses_INR": "1200",
+        "approval": false,
+        "total_INR": "15600",
+        "cap_INR": "5000",
+        "eligible": true
+      }
+    },
+    "errors": [],
+    "final_answer": "T101 total claimed = 3 x INR 4,800 + INR 1,200 = INR 15,600. [T1]\nReimbursable under the rate/approval rule as of 2026-12-11. The nightly rate is within the INR 5,000/night cap. Approval is not needed. [T1][D1]\nThe rate would exceed the INR 4,000/night cap in Travel policy v1. Travel policy v2 supersedes it from 2026-10-01. [T1][D2][D1]\nHotel receipts are mandatory. File within 30 days of trip completion. Approved exceptions must be recorded. [D3]",
+    "citations": [
+      "T1",
+      "D1",
+      "D2",
+      "D3"
+    ]
+  },
+  {
+    "request_id": "0a2a3e66f9bfdee2be6b",
+    "question": "Can T101 be reimbursed and what is the total claimed amount?",
+    "as_of": "2026-12-11",
+    "plan": {
+      "route": "both",
+      "intent": "expense",
+      "target": "T101"
+    },
+    "status": "DONE",
+    "failure_mode": "none",
+    "steps": [
+      {
+        "step": 1,
+        "status": "PLANNED",
+        "timestamp": "2026-12-12T20:52:56.275161+00:00"
+      },
+      {
+        "step": 2,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:56.275161+00:00"
+      },
+      {
+        "step": 3,
+        "status": "DONE",
+        "timestamp": "2026-12-12T20:52:56.276161+00:00"
+      }
+    ],
+    "tool_calls": [
+      {
+        "step": 2,
+        "tool": "retrieval",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.275161+00:00",
+        "finished_at": "2026-12-12T20:52:56.276161+00:00",
+        "retry_delay_seconds": 0
+      },
+      {
+        "step": 2,
+        "tool": "ledger",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.276161+00:00",
+        "finished_at": "2026-12-12T20:52:56.276161+00:00",
+        "retry_delay_seconds": 0
+      },
+      {
+        "step": 2,
+        "tool": "calculator",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.276161+00:00",
+        "finished_at": "2026-12-12T20:52:56.276161+00:00",
+        "retry_delay_seconds": 0
+      }
+    ],
+    "attempts": {
+      "retrieval": 1,
+      "ledger": 1,
+      "calculator": 1
+    },
+    "retrieved_doc_ids": [
+      "D2",
+      "D3",
+      "D1"
+    ],
+    "evidence": {
+      "documents": [
+        {
+          "doc_id": "D2",
+          "score": 5.10789734,
+          "flagged": false
+        },
+        {
+          "doc_id": "D3",
+          "score": 4.89120495,
+          "flagged": false
+        },
+        {
+          "doc_id": "D1",
+          "score": 4.27603954,
+          "flagged": false
+        }
+      ],
+      "active_policy": "D1",
+      "expense": {
+        "record_id": "T1",
+        "nights": 3,
+        "nightly_rate_INR": "4800",
+        "other_expenses_INR": "1200",
+        "approval": false,
+        "total_INR": "15600",
+        "cap_INR": "5000",
+        "eligible": true
+      }
+    },
+    "errors": [],
+    "final_answer": "T101 total claimed = 3 x INR 4,800 + INR 1,200 = INR 15,600. [T1]\nReimbursable under the rate/approval rule as of 2026-12-11. The nightly rate is within the INR 5,000/night cap. Approval is not needed. [T1][D1]\nThe rate would exceed the INR 4,000/night cap in Travel policy v1. Travel policy v2 supersedes it from 2026-10-01. [T1][D2][D1]\nHotel receipts are mandatory. File within 30 days of trip completion. Approved exceptions must be recorded. [D3]",
+    "citations": [
+      "T1",
+      "D1",
+      "D2",
+      "D3"
+    ]
+  }
+]

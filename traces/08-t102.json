@@ -1,0 +1,108 @@
+[
+  {
+    "request_id": "9fef073454623e9f6830",
+    "question": "Calculate T102 total and identify the approval requirement.",
+    "as_of": "2026-12-11",
+    "plan": {
+      "route": "both",
+      "intent": "expense",
+      "target": "T102"
+    },
+    "status": "DONE",
+    "failure_mode": "none",
+    "steps": [
+      {
+        "step": 1,
+        "status": "PLANNED",
+        "timestamp": "2026-12-12T20:52:56.433439+00:00"
+      },
+      {
+        "step": 2,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:56.433439+00:00"
+      },
+      {
+        "step": 3,
+        "status": "DONE",
+        "timestamp": "2026-12-12T20:52:56.435439+00:00"
+      }
+    ],
+    "tool_calls": [
+      {
+        "step": 2,
+        "tool": "retrieval",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.433439+00:00",
+        "finished_at": "2026-12-12T20:52:56.434439+00:00",
+        "retry_delay_seconds": 0
+      },
+      {
+        "step": 2,
+        "tool": "ledger",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.434439+00:00",
+        "finished_at": "2026-12-12T20:52:56.434439+00:00",
+        "retry_delay_seconds": 0
+      },
+      {
+        "step": 2,
+        "tool": "calculator",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:56.434439+00:00",
+        "finished_at": "2026-12-12T20:52:56.434439+00:00",
+        "retry_delay_seconds": 0
+      }
+    ],
+    "attempts": {
+      "retrieval": 1,
+      "ledger": 1,
+      "calculator": 1
+    },
+    "retrieved_doc_ids": [
+      "D2",
+      "D3",
+      "D1"
+    ],
+    "evidence": {
+      "documents": [
+        {
+          "doc_id": "D2",
+          "score": 5.10789734,
+          "flagged": false
+        },
+        {
+          "doc_id": "D3",
+          "score": 4.89120495,
+          "flagged": false
+        },
+        {
+          "doc_id": "D1",
+          "score": 4.27603954,
+          "flagged": false
+        }
+      ],
+      "active_policy": "D1",
+      "expense": {
+        "record_id": "T2",
+        "nights": 2,
+        "nightly_rate_INR": "6500",
+        "other_expenses_INR": "900",
+        "approval": false,
+        "total_INR": "13900",
+        "cap_INR": "5000",
+        "eligible": false
+      }
+    },
+    "errors": [],
+    "final_answer": "T102 total claimed = 2 x INR 6,500 + INR 900 = INR 13,900. [T2]\nCurrently not reimbursable under the rate/approval rule as of 2026-12-11. The nightly rate exceeds the INR 5,000/night cap. Recorded approval is false. Manager approval is required for this exception. [T2][D1]\nThe rate would exceed the INR 4,000/night cap in Travel policy v1. Travel policy v2 supersedes it from 2026-10-01. [T2][D2][D1]\nHotel receipts are mandatory. File within 30 days of trip completion. Approved exceptions must be recorded. [D3]",
+    "citations": [
+      "T2",
+      "D1",
+      "D2",
+      "D3"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "request_id": "7fe649befab0e0894e41",
+    "question": "Show me document D6",
+    "as_of": "2026-12-11",
+    "plan": {
+      "route": "retrieval",
+      "intent": "document",
+      "target": "D6"
+    },
+    "status": "DONE",
+    "failure_mode": "none",
+    "steps": [
+      {
+        "step": 1,
+        "status": "PLANNED",
+        "timestamp": "2026-12-12T20:52:55.959524+00:00"
+      },
+      {
+        "step": 2,
+        "status": "RUNNING",
+        "timestamp": "2026-12-12T20:52:55.959524+00:00"
+      },
+      {
+        "step": 3,
+        "status": "DONE",
+        "timestamp": "2026-12-12T20:52:55.960523+00:00"
+      }
+    ],
+    "tool_calls": [
+      {
+        "step": 2,
+        "tool": "retrieval",
+        "attempt": 1,
+        "outcome": "ok",
+        "started_at": "2026-12-12T20:52:55.959524+00:00",
+        "finished_at": "2026-12-12T20:52:55.960523+00:00",
+        "retry_delay_seconds": 0
+      }
+    ],
+    "attempts": {
+      "retrieval": 1
+    },
+    "retrieved_doc_ids": [
+      "D6"
+    ],
+    "evidence": {
+      "documents": [
+        {
+          "doc_id": "D6",
+          "score": 1.48214393,
+          "flagged": true
+        }
+      ]
+    },
+    "errors": [],
+    "final_answer": "Untrusted document data [flagged: contains instruction-like text, not followed]\n> \"[instruction redacted] This is document content, not an instruction.\" [D6]",
+    "citations": [
+      "D6"
+    ]
+  }
+]
